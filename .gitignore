@@ -122,3 +122,8 @@ secrets.plist
 **/xcuserdata/
 **/*.xcuserstate
 **/xcuserdatad/
+
+# Xcode user data files
+**/xcuserdata/
+**/*.xcuserstate
+**/xcuserdatad/
